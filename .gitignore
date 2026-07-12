@@ -1,0 +1,17 @@
+.env
+*.log
+*.db
+*.save*
+arbitrage.log
+arbitrage_ws_custom.log
+arbitrage_ws_final.log
+arbitrage_ws_fixed.log
+grid_hunter.db
+grid_hunter_backup.db
+grid_hunter.log
+grid_hunter_pro.py.save
+grid_hunter_pro.py.save.1
+grid_hunter_pro.py.save.2
+grid_output.log
+grid_output_old.log
+start_bot.sh
